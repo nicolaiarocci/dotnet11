@@ -9,7 +9,7 @@
          Commentata, il compilatore genera le state machine come fino a .NET 10.
          Verificato su SDK 11.0.100: basta il flag del compilatore,
          non esiste una proprietà MSBuild dedicata. -->
-    <!-- <Features>$(Features);runtime-async=on</Features> -->
+    <Features>$(Features);runtime-async=on</Features>
   </PropertyGroup>
 
 </Project>
